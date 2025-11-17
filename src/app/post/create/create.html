@@ -1,0 +1,13 @@
+<div class="newPostForm">
+    <div class="header">
+        <h2>Create Employee Form</h2>
+    </div>
+    <form [formGroup]="postForm" (ngSubmit)="Onsubmit()"> 
+        <input type="text" placeholder="Name"  formControlName="name">
+        <input type="text" placeholder="Email" formControlName="email">
+        <input type="text" placeholder="Mobile" formControlName="mobile">
+        <input type="text" placeholder="Department" formControlName="department">
+        <button type="submit"  [disabled]="this.postForm.invalid" class=" btn btn-primary">Create</button>
+        <a routerLink = "/posts">Go to Dashboard</a>    
+    </form>
+</div>

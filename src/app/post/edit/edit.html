@@ -1,0 +1,17 @@
+<div class="newUpdateForm">
+    <div class="header">
+        <h2>Edit Employee Form</h2>
+    </div>
+
+        <form [formGroup]="updateForm" (ngSubmit)="OnUpdate()">
+            <input type="text" placeholder="Name" formControlName="name" required>
+            <input type="text" placeholder="Email" formControlName="email" required>
+            <input type="text" placeholder="Mobile" formControlName="mobile" required>
+            <input type="text" placeholder="Department" formControlName="department" required>
+            <button type="submit" [disabled]="updateForm.invalid" class="btn btn-primary">Edit</button>
+            <!--button type="button" (click)="updateEmp()">Edit</button-->
+
+            <a routerLink = "/posts">Go back to Dashboard</a>
+            
+        </form>
+</div>

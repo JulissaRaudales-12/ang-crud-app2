@@ -1,0 +1,32 @@
+{
+  "employees": [
+    {
+      "name": "miri",
+      "email": "miri@gmail.com",
+      "mobile": "96784542",
+      "department": "DSA",
+      "id": "1"
+    },
+    {
+      "name": "EMPLEADO2",
+      "email": "Emp2@gmail.com",
+      "mobile": "98741236",
+      "department": "DSA",
+      "id": "2"
+    },
+    {
+      "name": "Julissa",
+      "email": "jl@gmail.com",
+      "mobile": "89747562",
+      "department": "DIE",
+      "id": "ff6c"
+    },
+    {
+      "name": "Alex",
+      "email": "aflowers@gmail.com",
+      "mobile": "97989596",
+      "department": "VillaNueva",
+      "id": "3bcc"
+    }
+  ]
+}
